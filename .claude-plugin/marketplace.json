@@ -1,0 +1,13 @@
+{
+  "name": "citrel",
+  "owner": { "name": "Citrel", "email": "reachout@citrel.ai" },
+  "metadata": { "description": "Web reading for AI agents, by Citrel" },
+  "plugins": [
+    {
+      "name": "citrel-reader",
+      "source": "./",
+      "description": "Read a public web page, PDF or JavaScript app as clean markdown. Also reads npm package pages and Stack Overflow questions that answer 403 to agents.",
+      "category": "productivity"
+    }
+  ]
+}

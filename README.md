@@ -24,6 +24,33 @@ npx skills add guptaprakhariitr/citrel-skills
 
 Then ask your agent: "Read https://example.com as markdown."
 
+## Install as a plugin or extension
+
+These add the skill and an MCP server, so your agent gets a `read_page` tool.
+
+Claude Code:
+
+```text
+/plugin install citrel-reader --marketplace guptaprakhariitr/citrel-skills
+```
+
+Gemini CLI:
+
+```bash
+gemini extensions install https://github.com/guptaprakhariitr/citrel-skills
+```
+
+The MCP server is the npm package [web-to-markdown-mcp](https://www.npmjs.com/package/web-to-markdown-mcp). On its first read it creates a free trial key by itself and saves it on your computer. No email or card is needed. The skill on its own makes no account.
+
+## When it helps
+
+| Your agent sees | What you get instead |
+|---|---|
+| An empty page from a JavaScript site | The text after a real browser has loaded it |
+| HTTP 403 from npmjs.com or stackoverflow.com | The package page or question, read through the site's official public API |
+| A PDF it can't open | The text as markdown |
+| A bot check or login page | The reason it's blocked, not the challenge page passed off as content |
+
 ## Good to know
 
 - It reads one URL at a time. It does not search the web or crawl sites.
