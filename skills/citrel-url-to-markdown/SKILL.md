@@ -1,7 +1,7 @@
 ---
 name: citrel-url-to-markdown
 description: Read a public web page, PDF or JavaScript app as clean markdown when you have its URL. Use when a plain fetch returns messy HTML, an empty app shell, a PDF, or HTTP 403 from npmjs.com or stackoverflow.com. Not for web search or pages behind a login.
-version: 1.1.0
+version: 1.1.1
 metadata:
   openclaw:
     requires:
