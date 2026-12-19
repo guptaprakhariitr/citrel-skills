@@ -24,6 +24,16 @@ npx skills add guptaprakhariitr/citrel-skills
 
 Then ask your agent: "Read https://example.com as markdown."
 
+## No install: put the reader in front of a URL
+
+Any agent or tool that can fetch a URL can use the reader directly:
+
+```bash
+curl https://reader.citrel.ai/r/https://example.com
+```
+
+You get the page as markdown. Long pages and PDFs come in parts: the answer says how to ask for the next part.
+
 ## Install as a plugin or extension
 
 These add the skill and an MCP server, so your agent gets a `read_page` tool.
