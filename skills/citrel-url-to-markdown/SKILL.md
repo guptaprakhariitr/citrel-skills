@@ -1,7 +1,7 @@
 ---
 name: citrel-url-to-markdown
-description: Read a public web page, PDF or JavaScript app as clean markdown when you have its URL. Use when a plain fetch returns messy HTML, an empty app shell, a PDF, or HTTP 403 from npmjs.com or stackoverflow.com. Not for web search or pages behind a login.
-version: 1.1.2
+description: "Read a web page or PDF from its URL as clean markdown: a web page reader for articles, docs, JavaScript pages, PDF, Word and Excel files. Use when a plain fetch returns messy HTML, an empty page, a PDF, or HTTP 403 from npmjs.com or stackoverflow.com. Finds a phrase inside a long PDF. 20 free reads a day, no API key. Not for web search or pages behind a login."
+version: 1.2.0
 metadata:
   openclaw:
     requires:
@@ -35,6 +35,19 @@ Add these with more `--data-urlencode` arguments:
 - `render=always`: use a browser. The default, `auto`, does this only when needed.
 - `max_chars=20000`: return less text.
 - `offset=20000`: continue a long page.
+- `find=<word or phrase>`: return only the passages that hold it. Use it for a long page or PDF: it is one read, however long the file is.
+- `pages=2-5`: read only these pages of a PDF.
+- `extract=tables` or `extract=links`, together with `format=json`: also get the tables or the links as JSON.
+
+Example: find one word in a paper.
+
+```bash
+curl -sG "https://reader.citrel.ai/r?src=skill" \
+  --data-urlencode "url=https://arxiv.org/pdf/1706.03762" \
+  --data-urlencode "find=BLEU"
+```
+
+PDF files (up to 30 MB and 300 pages), Word (`.docx`) and Excel (`.xlsx`) files use the same command: send the address of the file. A scanned PDF with no text layer cannot be read.
 
 ## Read with a key
 
