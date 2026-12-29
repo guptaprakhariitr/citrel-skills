@@ -1,0 +1,11 @@
+{
+  "name": "citrel-reader",
+  "version": "1.0.0",
+  "description": "Reads a public web page, PDF, Word or Excel file from its URL as markdown, so the agent works from the current docs. Finds a phrase inside a long PDF. The plugin is free and needs no key for the daily free reads. The hosted Citrel Reader service charges for more reads after a free trial.",
+  "author": { "name": "Citrel", "email": "reachout@citrel.ai" },
+  "homepage": "https://reader.citrel.ai/docs",
+  "repository": "https://github.com/guptaprakhariitr/citrel-skills",
+  "license": "MIT",
+  "logo": "assets/logo.png",
+  "keywords": ["markdown", "pdf", "documentation", "web-page", "mcp"]
+}

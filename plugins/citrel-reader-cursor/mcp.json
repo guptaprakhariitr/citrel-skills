@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "citrel-reader": { "url": "https://reader.citrel.ai/mcp" }
+  }
+}

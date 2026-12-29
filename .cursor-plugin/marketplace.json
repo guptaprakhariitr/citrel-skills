@@ -1,0 +1,12 @@
+{
+  "name": "citrel",
+  "owner": { "name": "Citrel", "email": "reachout@citrel.ai" },
+  "metadata": { "description": "Web and PDF reading for Cursor agents, by Citrel" },
+  "plugins": [
+    {
+      "name": "citrel-reader",
+      "source": "plugins/citrel-reader-cursor",
+      "description": "Read a public web page, PDF, Word or Excel file from its URL as markdown."
+    }
+  ]
+}
