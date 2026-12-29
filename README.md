@@ -2,7 +2,7 @@
 
 A skill that lets an AI agent read a public web page, PDF or JavaScript app as clean markdown.
 
-It uses [Citrel Reader](https://reader.citrel.ai), a hosted service made by the owner of this repo. The URL you read is sent to `reader.citrel.ai`. Reads without a key are free, up to 20 a day per network.
+It uses [Citrel Reader](https://reader.citrel.ai), a hosted service made by the owner of this repo. The URL you read is sent to `reader.citrel.ai`. Reads without a key are free, up to 20 a day per network. When demand is high, that free limit can be lower for a while.
 
 ## Get started with Claude Code
 
@@ -38,11 +38,14 @@ You get the page as markdown. Long pages and PDFs come in parts: the answer says
 
 These add the skill and an MCP server, so your agent gets a `read_page` tool.
 
-Claude Code:
+Claude Code (in a session):
 
 ```text
-/plugin install citrel-reader --marketplace guptaprakhariitr/citrel-skills
+/plugin marketplace add guptaprakhariitr/citrel-skills
+/plugin install citrel-reader@citrel
 ```
+
+The marketplace name is `citrel` (from `.claude-plugin/marketplace.json`). On Claude Code 2.1.275 or later you can also run `/plugin install citrel-reader --marketplace guptaprakhariitr/citrel-skills`. From a shell: `claude plugin marketplace add guptaprakhariitr/citrel-skills` then `claude plugin install citrel-reader@citrel`.
 
 Gemini CLI:
 

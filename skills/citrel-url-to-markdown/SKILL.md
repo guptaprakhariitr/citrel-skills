@@ -1,7 +1,7 @@
 ---
 name: citrel-url-to-markdown
-description: "Read a web page or PDF from its URL as clean markdown: a web page reader for articles, docs, JavaScript pages, PDF, Word and Excel files. Use when a plain fetch returns messy HTML, an empty page, a PDF, or HTTP 403 from npmjs.com or stackoverflow.com. Finds a phrase inside a long PDF. 20 free reads a day, no API key. Not for web search or pages behind a login."
-version: 1.2.0
+description: "Read a web page or PDF from its URL as clean markdown: a web page reader for articles, docs, JavaScript pages, PDF, Word and Excel files. Use when a plain fetch returns messy HTML, an empty page, a PDF, or HTTP 403 from npmjs.com or stackoverflow.com. Finds a phrase inside a long PDF. 20 free reads a day, no API key. The free limit can be lower for a while. Not for web search or pages behind a login."
+version: 1.2.1
 metadata:
   openclaw:
     requires:
@@ -10,7 +10,7 @@ metadata:
     envVars:
       - name: CITREL_READER_KEY
         required: false
-        description: Optional Citrel Reader API key. Without it you get 20 free reads a day per network.
+        description: Optional Citrel Reader API key. Without it you get 20 free reads a day per network. When demand is high, that free limit can be lower for a while.
     homepage: https://reader.citrel.ai/docs
 ---
 
@@ -73,4 +73,4 @@ Send the normal page URL, for example `https://www.npmjs.com/package/zod`. Citre
 
 ## Cost
 
-20 reads a day per network are free. A page that needs a browser counts as 2. With a key, the trial is free, then $10 buys 10,000 units (1 per plain page, 2 per rendered page).
+20 reads a day per network are free. When demand is high, that free limit can be lower for a while. A page that needs a browser counts as 2. With a key, the trial is free, then $10 buys 10,000 units (1 per plain page, 2 per rendered page).
