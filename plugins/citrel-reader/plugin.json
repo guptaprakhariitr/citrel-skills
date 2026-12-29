@@ -1,0 +1,11 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "citrel-reader",
+  "version": "1.0.0",
+  "description": "Reads a public web page, PDF, Word or Excel file from its URL as markdown, so Copilot can work from the current docs instead of raw HTML. Finds a phrase inside a long PDF and says why a page cannot be read. Uses the hosted Citrel Reader service.",
+  "author": { "name": "Citrel", "url": "https://reader.citrel.ai" },
+  "homepage": "https://reader.citrel.ai/docs",
+  "repository": "https://github.com/guptaprakhariitr/citrel-skills",
+  "license": "MIT",
+  "keywords": ["markdown", "pdf", "documentation", "web-page", "mcp"]
+}

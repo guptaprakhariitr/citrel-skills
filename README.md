@@ -53,7 +53,9 @@ Gemini CLI:
 gemini extensions install https://github.com/guptaprakhariitr/citrel-skills
 ```
 
-The MCP server is the npm package [web-to-markdown-mcp](https://www.npmjs.com/package/web-to-markdown-mcp). On its first read it creates a free trial key by itself and saves it on your computer. No email or card is needed. The skill on its own makes no account.
+GitHub Copilot CLI: the folder `plugins/citrel-reader` is a plugin in the open Agent Plugins format. It holds a skill and the remote MCP server, and needs no key to start.
+
+For Claude Code and Gemini CLI, the MCP server is the npm package [web-to-markdown-mcp](https://www.npmjs.com/package/web-to-markdown-mcp). On its first read it creates a free trial key by itself and saves it on your computer. No email or card is needed. The skill on its own makes no account.
 
 ## When it helps
 
