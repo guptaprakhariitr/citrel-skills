@@ -6,7 +6,7 @@ It uses [Citrel Reader](https://reader.citrel.ai), a hosted service made by the 
 
 ## Get started with Claude Code
 
-Paste this into Claude Code or Cursor:
+Paste this into Claude Code, Cursor or Grok Build:
 
 ```text
 Clone https://github.com/guptaprakhariitr/citrel-skills and read README.md and
@@ -55,7 +55,11 @@ gemini extensions install https://github.com/guptaprakhariitr/citrel-skills
 
 GitHub Copilot CLI: the folder `plugins/citrel-reader` is a plugin in the open Agent Plugins format. It holds a skill and the remote MCP server, and needs no key to start.
 
-Cursor: the folder `plugins/citrel-reader-cursor` is a Cursor plugin with the same skill and remote MCP server. Try it with `cursor-agent --plugin-dir plugins/citrel-reader-cursor`.
+Grok Build (the new name of Cursor): the folder `plugins/citrel-reader-cursor` is a plugin with the same skill and remote MCP server, also listed in the [community directory](https://grok-build.directory/plugins/citrel-reader). Try it with `cursor-agent --plugin-dir plugins/citrel-reader-cursor`. For the terminal app, add only the MCP server:
+
+```bash
+grok mcp add --transport http citrel-reader https://reader.citrel.ai/mcp
+```
 
 For Claude Code and Gemini CLI, the MCP server is the npm package [web-to-markdown-mcp](https://www.npmjs.com/package/web-to-markdown-mcp). On its first read it creates a free trial key by itself and saves it on your computer. No email or card is needed. The skill on its own makes no account.
 
